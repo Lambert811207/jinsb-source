@@ -4,7 +4,7 @@
  "packages": [
   {
    "id": "local.duobar.capsule.dualsim.net",
-   "name": "双卡胶囊 · VPN + 5Gᴬ 测试版",
+   "name": "双卡胶囊 · VPN + 5Gᴬ",
    "version": "1.2.4-zh6.net3",
    "author": "Lober26 · 007over 汉化 · 本地网络显示改版",
    "description": "电量环：低电量模式优先黄色；否则充电绿色，未充电且 ≤20% 红色，正常时与电量数字同色，不读取隐藏电池图标的颜色。VPN 连接时 Wi-Fi 图标或蜂窝制式变绿，断开恢复；扩展 5Gᴬ 识别。请先关闭其他 DuoBar。基于 007over 1.2.4-zh6，未真机验证。",
